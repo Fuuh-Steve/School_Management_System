@@ -1,0 +1,6 @@
+{
+  "name": "Group 10 Academy",
+  "description": "Unified institutional school management platform with dedicated secure portals for students, lecturers, and school administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
